@@ -40,7 +40,6 @@ judo-jsl-tmbundle/
 │   │   ├── create-release-on-master.yml
 │   │   ├── create-release-tagged.yml
 │   │   ├── bump-version.yml
-│   │   ├── build-dependabot.yml
 │   │   ├── delete-old-draft-releases.yml
 │   │   ├── sync-labels.yml
 │   │   └── jira-description-to-pr.yml
